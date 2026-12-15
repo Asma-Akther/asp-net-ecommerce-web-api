@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9ZeC+mIDb/A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jannat\\dotnet\\asp-net-Ecommerce-web-api\\asp-net-Ecommerce-web-api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jannat\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\Jannat\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
